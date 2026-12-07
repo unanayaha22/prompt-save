@@ -845,7 +845,7 @@ function PromptSave() {
 
   return (
     <div className="min-h-screen w-full relative">
-      <div className="max-w-2xl lg:max-w-[1400px] mx-auto px-5 lg:px-8 pt-8 pb-28 relative">
+      <div className="max-w-2xl lg:max-w-[1640px] mx-auto px-5 lg:px-8 pt-8 pb-28 relative">
         {/* Admin login/logout toggle */}
         <div className="flex justify-end mb-8">
           <button
@@ -988,7 +988,7 @@ function PromptSave() {
             {promptsError}
           </div>
         ) : pageItems.length > 0 ? (
-          <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-5">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8">
             {pageItems.map((item) => (
               <div
                 key={item.id}
@@ -1029,7 +1029,7 @@ function PromptSave() {
                           </p>
                         )}
                         <div
-                          className="h-28 overflow-y-auto bg-[#fdfaf5] border-2 border-black rounded-lg p-3 text-[13px] leading-relaxed text-black"
+                          className="h-28 lg:h-32 overflow-y-auto bg-[#fdfaf5] border-2 border-black rounded-lg p-3 text-[13px] leading-relaxed text-black"
                           style={{ fontFamily: "'Courier New', monospace" }}
                         >
                           {field.text}
